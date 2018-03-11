@@ -6,6 +6,3 @@ Fixes Item Slots, by injecting a style sheet that changes the width from 31 pixe
 
 ## Export: Crafting Report
 Add a button to a Crafting Report, that allows export to external URL, requires the user have access to a PHP server. Useful for 100 craft builds, allows posting of external URL in chat so others can see what you have, browse there specs.
-
-
-Copyright 2018+ Paul Wratt
